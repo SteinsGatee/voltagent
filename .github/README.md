@@ -35,13 +35,13 @@ VoltAgent 是用 TypeScript 搭建 AI Agent 的框架。这是我的分支，只
 
 ## 自己试一下
 
-需要 Node.js 20 或更高版本。这样只安装这一个模块要用的包，不会装上整个仓库的依赖。
+需要 Node.js 20 或更高版本。这样只安装和测试这次修复涉及的部分，不会装上整个仓库的依赖。
 
 ```sh
 git clone --depth 1 https://github.com/SteinsGatee/voltagent
 cd voltagent/packages/rag
 npm install --workspaces=false --no-package-lock
-npx vitest run
+npx vitest run html-chunker
 ```
 
 ## 这个仓库的分支

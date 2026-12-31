@@ -33,13 +33,13 @@ The tests cover the tricky cases: comments over several lines, comments that end
 
 ## Try it
 
-You need Node.js 20 or later. These commands install only what this one package needs, not the whole repository.
+You need Node.js 20 or later. These commands install and test only what this fix touches, not the whole repository.
 
 ```sh
 git clone --depth 1 https://github.com/SteinsGatee/voltagent
 cd voltagent/packages/rag
 npm install --workspaces=false --no-package-lock
-npx vitest run
+npx vitest run html-chunker
 ```
 
 ## Branches in this fork
